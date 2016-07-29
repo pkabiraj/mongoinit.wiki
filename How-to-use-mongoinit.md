@@ -1,5 +1,4 @@
-# How to use mongoinit
-## Changelog file example
+# Changelog file example
 Create a changelog file with _.xml_ extension.
 **NOTE**: No dtd or xsd is defined yet, so just follow the example below (say file name is **mycollectionChangeset.xml**) -
 
@@ -12,7 +11,7 @@ Create a changelog file with _.xml_ extension.
       </changeSet>
     </mongoChangeLog>
 
-## Spring Integration
+# Spring Integration
 Define a bean in your spring bean file like below -
 
     <?xml version="1.0" encoding="UTF-8"?>
@@ -53,3 +52,10 @@ Define a bean in your spring bean file like below -
         <mongo:options auto-connect-retry="true" />
       </mongo:mongo>
     </beans>
+
+# Maven dependencies
+    <dependency>
+      <groupId>org.springframework.data</groupId>
+      <artifactId>spring-data-mongodb</artifactId>
+      <version>1.0.1.RELEASE</version>
+    </dependency> 
